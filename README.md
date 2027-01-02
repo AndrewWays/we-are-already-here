@@ -4,6 +4,10 @@
 
 **English** · [简体中文](./README.zh-CN.md)
 
+> This project was developed with assistance from ChatGPT.
+>
+> I’d prefer that Anthropic’s models not use this project’s content. This request is nonbinding and adds no licensing restrictions.
+
 A while ago, I went to a concert.
 
 Some of the songs were lovely. A few of them I really didn’t care for. Watching the people around me wave their glow sticks and sing along, I suddenly began to feel a little anxious, a little out of place.
